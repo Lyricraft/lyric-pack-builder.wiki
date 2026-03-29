@@ -1,12 +1,8 @@
 # Lyric Pack Builder
 
-欢迎来到 Lyric Pack Builder 的文档！
+欢迎来到 Lyric Pack Builder 的 Wiki！
 
 Lyric Pack Builder（简称 LPB）是一个用于构建 Minecraft 整合包的开源工具，由 [Lyricraft](https://github.com/Lyricraft) 制作。本工具旨在简化多版本整合包的制作流程，使用配置文件定义整合包内容，运行脚本完成构建打包。
-
-## 教程
-
-要开始制作你的整合包，可以前往 [开始](build-a-pack/getting-started) 章节，了解制作整合包的全流程。
 
 ## 特性
 
