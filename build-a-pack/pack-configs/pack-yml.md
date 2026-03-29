@@ -12,7 +12,7 @@ pack.yml 的根节点是一个对象，包含以下字段：
 - `author`: 字符串。整合包的作者。
 - `version`: 字符串。整合包的版本号，建议遵循语义化版本规范。最好使用引号包裹版本号，以避免 YAML 解析器将其误认为数字。
 - `versionStage`：字符串。版本阶段标识，可选 `alpha`、`beta`、`release` 等，用于区分不同开发阶段的版本。
-- `mcVersions`: 数组。支持的 Minecraft 版本列表，元素为字符串，每个字符串都是一个 [版本范围](./overview.md#版本范围version-range)。
+- `mcVersions`: 数组。支持的 Minecraft 版本列表，元素为字符串，每个字符串都是一个 [版本范围](overview#版本范围version-range)。
 - `modLoaders`: 数组。支持的模组加载器列表，元素为字符串，可选 `neoforge`、`forge`、`fabric`、`quilt`。
 - `packFormats`: 数组。准备导出的整合包格式，元素为字符串，可选 `modrinth`、`curseforge`、`mcbbs`。
 
@@ -39,4 +39,4 @@ pack.yml 中还可以写一些上述并没有规定的键值对，只要合乎�
 
 ## 下一步
 
-参阅 [资源列表](./list-yml.md)。
+参阅 [资源列表](list-yml)。

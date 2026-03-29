@@ -6,7 +6,7 @@ Lyric Pack Builder（简称 LPB）是一个用于构建 Minecraft 整合包的�
 
 ## 教程
 
-要开始制作你的整合包，可以前往 [开始](./zh-cn/getting-started.md) 章节，了解制作整合包的全流程。
+要开始制作你的整合包，可以前往 [开始](build-a-pack/getting-started) 章节，了解制作整合包的全流程。
 
 ## 特性
 
